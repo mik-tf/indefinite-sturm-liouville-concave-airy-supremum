@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sharp Airy Supremum for Dirichlet Eigenvalue Ratios of Symmetric Concave Sign-Changing Weights"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/indefinite-sturm-liouville-concave-airy-supremum"
+license: CC-BY-4.0
+keywords:
+  - Sturm-Liouville problem
+  - indefinite weight
+  - eigenvalue ratio
+  - concave weight
+  - Airy function
+  - Wronskian reversal

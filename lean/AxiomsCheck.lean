@@ -1,0 +1,8 @@
+import IndefiniteSLAiry
+
+#print axioms IndefiniteSLAiry.concave_chord_bounds
+#print axioms IndefiniteSLAiry.b_eq_one_ratio_le_eight
+#print axioms IndefiniteSLAiry.wronskian_turn
+#print axioms IndefiniteSLAiry.wronskian_turn_unbounded
+#print axioms IndefiniteSLAiry.tail_moment_obstruction
+#print axioms IndefiniteSLAiry.wall_gain

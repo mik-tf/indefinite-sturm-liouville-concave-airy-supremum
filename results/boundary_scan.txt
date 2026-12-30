@@ -1,0 +1,29 @@
+1. BOUNDARY w(1) >= 0 (NON-SIGN-CHANGING CONCAVE WEIGHTS ON [-1, 1]): RATIO <= 8 (FD N=400)
+  constant w=1                  : lam_e=2.46740 (pi^2/4=2.46740), lam_o=9.86955 (2*pi^2=19.73921), ratio=3.999985
+  flat+ramp a=0.5, w(1)=0.2     : lam_e=2.56188 (pi^2/4=2.46740), lam_o=11.09761 (2*pi^2=19.73921), ratio=4.331826
+  parabola w=1-0.7*x^2          : lam_e=2.71125 (pi^2/4=2.46740), lam_o=12.20483 (2*pi^2=19.73921), ratio=4.501552
+  marginal w=1-x^2              : lam_e=2.82776 (pi^2/4=2.46740), lam_o=13.48564 (2*pi^2=19.73921), ratio=4.769021
+  marginal tent w=1-x           : lam_e=3.47661 (pi^2/4=2.46740), lam_o=18.95615 (2*pi^2=19.73921), ratio=5.452484
+
+2. NEAR-BOUNDARY B -> 1+ ON NORMALIZED [0, B] (FD N=400)
+  B=1.02 (linear 1-x): lam_e=3.36823, lam_o=18.53359, ratio=5.502476
+  B=1.05 (linear 1-x): lam_e=3.21686, lam_o=17.94935, ratio=5.579782
+  B=1.15 (linear 1-x): lam_e=2.79335, lam_o=16.36490, ratio=5.858531
+  B=1.50 (linear 1-x): lam_e=1.91325, lam_o=13.59696, ratio=7.106721
+  B=2.00 (linear 1-x): lam_e=1.37889, lam_o=12.82367, ratio=9.299969
+  B=3.00 (linear 1-x): lam_e=1.08824, lam_o=12.78139, ratio=11.745039
+
+3. FLAT-TOP AND MULTI-CORNER CONCAVE POLYGONS ON [0, 6] (FD N=450)
+  flat top a=0.10: ratio=11.909256 < 12.087474
+  flat top a=0.50: ratio=9.180339 < 12.087474
+  flat top a=0.90: ratio=5.988884 < 12.087474
+  flat top a=0.99: ratio=4.749740 < 12.087474
+  4-corner concave    : ratio=9.951264 < 12.087474
+  5-corner concave    : ratio=9.647515 < 12.087474
+
+4. STEP WEIGHT SCALING SAMPLES: eps = a^2, eps = a, AND FIXED eps = 1
+  a=0.100: eps=a^2 ->   25.6370, eps=a ->  24.4782, eps=1.0 -> 9.0000
+  a=0.040: eps=a^2 ->   62.6456, eps=a ->  54.3806, eps=1.0 -> 9.0000
+  a=0.015: eps=a^2 ->  165.4525, eps=a -> 132.8098, eps=1.0 -> 9.0000
+
+ALL BOUNDARY CHECKS PASS

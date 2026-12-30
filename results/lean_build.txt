@@ -1,0 +1,63 @@
+✔ [18250/18254] Built IndefiniteSLAiry.Core (6.2s)
+✔ [18252/18254] Built IndefiniteSLAiry (4.3s)
+Build completed successfully (18254 jobs).
+--- AXIOMS CHECK ---
+'IndefiniteSLAiry.concave_chord_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndefiniteSLAiry.b_eq_one_ratio_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndefiniteSLAiry.wronskian_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndefiniteSLAiry.wronskian_turn_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndefiniteSLAiry.tail_moment_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndefiniteSLAiry.wall_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- LEANCHCHECKER ---
+leanchecker exit: 0
+--- LEAN CHALLENGE ---
+{
+  "ok": true,
+  "challenge": "Challenge.lean",
+  "sha256": "cae9531f80883d837315b1a481a9326058ad98f7eab5efc188aac405fa4517ea",
+  "lines": 57,
+  "theorems": [
+    "IndefiniteSLAiry.concave_chord_bounds",
+    "IndefiniteSLAiry.b_eq_one_ratio_le_eight",
+    "IndefiniteSLAiry.wronskian_turn",
+    "IndefiniteSLAiry.wronskian_turn_unbounded",
+    "IndefiniteSLAiry.tail_moment_obstruction",
+    "IndefiniteSLAiry.wall_gain"
+  ],
+  "modules": [
+    "IndefiniteSLAiry"
+  ],
+  "axioms": {
+    "IndefiniteSLAiry.concave_chord_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IndefiniteSLAiry.b_eq_one_ratio_le_eight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IndefiniteSLAiry.wronskian_turn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IndefiniteSLAiry.wronskian_turn_unbounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IndefiniteSLAiry.tail_moment_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IndefiniteSLAiry.wall_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
