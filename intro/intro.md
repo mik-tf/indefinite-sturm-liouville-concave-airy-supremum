@@ -2,7 +2,7 @@
 title: "Turning points and Airy tails: an introduction to sharp Dirichlet eigenvalue ratios for symmetric concave weights"
 description: "A plain-language introduction to the paper: how a continuous even concave weight that is positive at the center forces the ratio of the first two positive Dirichlet eigenvalues below an Airy root cube near 12.0875, while non-concave steps can push the ratio to infinity."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Turning points and Dirichlet Airy tails"
 
 **Keywords.** Indefinite Sturm-Liouville problem; Dirichlet eigenvalue ratio; concave weight; Airy function; turning point.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822272](https://doi.org/10.5281/zenodo.25822272). This text is licensed under CC BY 4.0.*
 
 # From positive strings to sign-changing weights {#sec.intro}
 

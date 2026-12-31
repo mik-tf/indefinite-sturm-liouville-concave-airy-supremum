@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822272](https://doi.org/10.5281/zenodo.25822272))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822272.svg)](https://doi.org/10.5281/zenodo.25822272)
 
 For the one-dimensional indefinite Sturm-Liouville problem `-u'' = lambda w(x) u` on `[-1, 1]` with Dirichlet boundary conditions `u(+-1) = 0` and a continuous even concave weight `w` having `w(0) > 0`, this research paper proves that the ratio of the first two positive eigenvalues is strictly below `(|a_1|/|a_1'|)^3 = 12.087474040854...`, where `a_1` and `a_1'` are the first negative zeros of `\mathrm{Ai}` and `\mathrm{Ai}'`.
 
@@ -39,7 +41,7 @@ The Lean 4 verification project (`lean/`) builds cleanly (`lake build`, exit 0) 
 
 ## Cite as
 
-Michaël Perreault, *Sharp Airy Supremum for Dirichlet Eigenvalue Ratios of Symmetric Concave Sign-Changing Weights*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Airy Supremum for Dirichlet Eigenvalue Ratios of Symmetric Concave Sign-Changing Weights*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

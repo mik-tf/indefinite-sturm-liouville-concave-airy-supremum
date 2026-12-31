@@ -2,7 +2,7 @@
 title: "Sharp Airy Supremum for Dirichlet Eigenvalue Ratios of Symmetric Concave Sign-Changing Weights"
 description: "For the one-dimensional Dirichlet Sturm-Liouville problem with a continuous even concave weight positive at the origin, the ratio of the first two positive eigenvalues is strictly below the Airy root cube ratio and approaches it asymptotically along steep linear tents."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 34L40, 47E05 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822272](https://doi.org/10.5281/zenodo.25822272). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -378,7 +378,7 @@ This study is restricted to one-dimensional regular Dirichlet problems $-u'' = \
 
 # Code and data {#sec.code}
 
-This archive holds the Lean 4 project (`lean/`, with statement file `lean/Challenge.lean`, verified library `lean/IndefiniteSLAiry/Core.lean`, and axiom audit `lean/AxiomsCheck.lean`), verification and plotting scripts (`code/`), archived outputs (`results/lean_build.txt`, `results/verify_airy_supremum.txt`, and `results/boundary_scan.txt`), figures (`figures/`), and an introduction (`intro/`). The Python scripts use Python 3 with NumPy and `mpmath` (plus Matplotlib for `code/generate_figures.py`): `make check` runs the verification and boundary-scan scripts, `make figures` redraws all three figures, `make pdf` compiles the PDFs via `mdtexpdf`, and `make lean` builds the Lean 4 library (`elan`). The code and data are archived at https://github.com/mik-tf/indefinite-sturm-liouville-concave-airy-supremum; the archived DOI is added in version 1.0.1.
+This archive holds the Lean 4 project (`lean/`, with statement file `lean/Challenge.lean`, verified library `lean/IndefiniteSLAiry/Core.lean`, and axiom audit `lean/AxiomsCheck.lean`), verification and plotting scripts (`code/`), archived outputs (`results/lean_build.txt`, `results/verify_airy_supremum.txt`, and `results/boundary_scan.txt`), figures (`figures/`), and an introduction (`intro/`). The Python scripts use Python 3 with NumPy and `mpmath` (plus Matplotlib for `code/generate_figures.py`): `make check` runs the verification and boundary-scan scripts, `make figures` redraws all three figures, `make pdf` compiles the PDFs via `mdtexpdf`, and `make lean` builds the Lean 4 library (`elan`). The code and data are archived at https://github.com/mik-tf/indefinite-sturm-liouville-concave-airy-supremum (DOI: 10.5281/zenodo.25822272).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
